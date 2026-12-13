@@ -76,7 +76,7 @@ PUSUN PT-Smart Pro(28개 낙구 지점) 볼머신을 휴대폰에서 조종하�
 - majiangtao2016/PusunDevice (2021): Pusun 제조사 패키지명(com.health.pusun.device, 앱 이름 "普尚体育")이지만
   **배드민턴 기계 매장용 태블릿 앱**, 블루투스가 아닌 유선 직렬(/dev/ttyS3), 라이선스 없음.
   같은 `AA … A5` 10바이트 형식을 써서 Pusun 기계들이 같은 계열 명령 형식을 쓴다는 정황만 확인
-- 공식 앱 2개: PusunTennis(id1589369467, v3.0에서 PT-Smart 지원 추가), PUSUN(id6748212857, 새 앱).
+- 공식 앱 2개: PusunTennis(id1589369467; 'v3.0에서 PT-Smart 지원'은 처음 요구서 내용, 검색으로는 미확인), PUSUN(id6748212857, 새 앱).
   둘 다 비공개 소스. 앱스토어 페이지는 이 작업 환경 네트워크에서 열리지 않음
 - **사용자 확인 (2026-12-13): 사용자의 Smart Pro는 PusunTennis 앱을 쓰지 않음** → **새 "PUSUN" 앱(id6748212857)으로 확인됨**.
   - PUSUN 앱: 제조사 Shenzhen Pushang Health Technology, iOS 14+, "푸샹 지능형 볼 발사기" 공용 앱(모드 전환·방향·간격·속도·회전).
@@ -88,3 +88,15 @@ PUSUN PT-Smart Pro(28개 낙구 지점) 볼머신을 휴대폰에서 조종하�
   1) 시험판으로 배터리 조회(공 안 나감) → 대답 오면 pusun-web 명령 계열이 맞음 → 단계적으로 발사 시험
   2) 안 맞으면 대안: (가) 안드로이드 폰을 한 번만 빌려 HCI 로그 (나) 아이폰+Mac이면 애플 블루투스 로그 프로파일
      (다) 윈도우 노트북 + nRF52840 동글(약 1~2만원) + Wireshark로 공중 신호 엿듣기
+
+## 앱 분석 조사 (2026-12-13)
+- PUSUN iOS 앱 버전 기록(앱스토어 검색 결과): 1.x는 2025년 시작, 2.9에서 PT-ProMax(테니스) 지원,
+  3.0에서 Dora Smart / Dora Smart Pro(탁구) 지원, 최신 3.4.7~3.5.5
+  → PUSUN 앱은 **테니스·탁구 기계를 함께 다루는 통합 앱**
+- 안드로이드 PusunIntelligence(com.pusun.pusunintelligence)는 Play 설명이 탁구 Dora용이지만,
+  PUSUN 앱처럼 통합 앱일 가능성 → **Smart Pro 명령이 들어 있을 가능성이 가장 큰 분석 대상**
+- 안드로이드 PusunTennis(com.pusun.pusuntennis): apkpure 최신 v2.3 = pusun-web 분석 버전과 같음
+- APK 직접 다운로드: apkpure 다운로드가 자동 접속 차단(Cloudflare)에 막힘. 우회하지 않음
+  → 사용자가 노트북 브라우저로 받아 Google 드라이브에 올리면 드라이브 연결로 가져와 분석
+- iOS 앱 파일은 애플 암호화라 분석 불가
+- 환경 네트워크에 apkpure.com, d.apkpure.com 허용을 추가해 둠 (필요 없으면 제거)
