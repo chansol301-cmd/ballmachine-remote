@@ -102,3 +102,6 @@ PUSUN PT-Smart Pro(28개 낙구 지점) 볼머신을 휴대폰에서 조종하�
 - 환경 네트워크에 apkpure.com, d.apkpure.com 허용을 추가해 둠 (필요 없으면 제거)
 - 재시도 결과: apkpure 다운로드 페이지 403(차단), PusunIntelligence는 apkpure에서 410(삭제됨) → apkpure 경로로는 불가
   → 남은 경로: 사용자가 브라우저로 다른 사이트(APKMirror·APKCombo 등)에서 받거나, 안드로이드 기기 Play 스토어, 또는 nRF52840 동글로 통신 기록
+- **확정 (공식 사이트 cnpusun.com "App Download" 페이지 QR 해독)**: PUSUN iOS(id6748212857)의 안드로이드판 =
+  `com.pusun.pusunintelligence` (Google Play). 공식 배포는 앱스토어/Play만, 공식 사이트에 APK 파일 직접 제공 없음
+- 환경 네트워크에 www.cnpusun.com, cnpusun.com 허용 추가
