@@ -486,6 +486,10 @@ $('btnCopy').onclick = async () => {
   }
 };
 
+// 예상 못 한 오류도 앱을 멈추지 않고 기록에 남긴다 (정지 버튼은 계속 작동)
+window.addEventListener('error', e => log('err', `화면 오류: ${e.message}`));
+window.addEventListener('unhandledrejection', e => log('err', `처리 안 된 오류: ${(e.reason && e.reason.message) || e.reason}`));
+
 if (!navigator.bluetooth) { $('nobt').style.display = 'block'; log('err', 'Web Bluetooth 없음: ' + navigator.userAgent); }
 else log('info', '준비됨. "PT 기기 찾기"를 누르세요.');
 refreshButtons();
