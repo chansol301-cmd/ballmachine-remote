@@ -65,7 +65,7 @@ PUSUN PT-Smart Pro(28개 낙구 지점) 볼머신을 휴대폰에서 조종하�
 ## 진행 상황
 - [x] pusun-web 프로토콜 분석
 - [x] 1단계 시험판 `index.html` (가짜 기기로 바이트 검증 완료)
-- [ ] GitHub 저장소 생성 (세션 권한으로 불가 → 사용자가 `pusun-smart-remote` 공개 저장소 생성 필요)
+- [ ] GitHub 저장소 생성: 사용자가 `chansol301-cmd/ballmachine-remote` (Public) 생성 중 (세션 권한으로는 생성 불가)
 - [ ] Pages 배포
 - [ ] nRF Connect 캡처 받기 (기계 이름, 서비스·특성 UUID, 공식 앱 메인 화면)
 - [ ] 코트 실기 시험 (최저 속도, 공 5~10개)

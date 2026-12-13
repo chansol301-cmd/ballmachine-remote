@@ -1,4 +1,4 @@
-# pusun-smart-remote
+# ballmachine-remote
 
 PUSUN PT-Smart Pro 테니스 볼머신을 휴대폰(아이폰·안드로이드) 브라우저에서 Web Bluetooth로 조종하는 웹앱.
 
