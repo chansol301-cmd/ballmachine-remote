@@ -79,6 +79,8 @@ PUSUN PT-Smart Pro(28개 낙구 지점) 볼머신을 휴대폰에서 조종하�
 - 공식 앱 2개: PusunTennis(id1589369467, v3.0에서 PT-Smart 지원 추가), PUSUN(id6748212857, 새 앱).
   둘 다 비공개 소스. 앱스토어 페이지는 이 작업 환경 네트워크에서 열리지 않음
 - **사용자 확인 (2026-12-13): 사용자의 Smart Pro는 PusunTennis 앱을 쓰지 않음** → **새 "PUSUN" 앱(id6748212857)으로 확인됨**.
+  - PUSUN 앱: 제조사 Shenzhen Pushang Health Technology, iOS 14+, "푸샹 지능형 볼 발사기" 공용 앱(모드 전환·방향·간격·속도·회전).
+  - 안드로이드판은 Google Play에서 "PusunIntelligence"라는 이름이라는 판매점 글이 있음(미확인)
   pusun-web은 PusunTennis 안드로이드 v2.3 기준이므로 Smart Pro 명령은 더 다를 수 있음 → 실기 기록/HCI 로그가 더 중요
 - Smart Pro 명령을 확실히 알아내는 방법: 안드로이드 폰의 "블루투스 HCI 스누프 로그"로
   공식 앱이 실제로 보내는 바이트를 기록 → 분석 (추측 없이 확정 가능)
