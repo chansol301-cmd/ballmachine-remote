@@ -100,3 +100,5 @@ PUSUN PT-Smart Pro(28개 낙구 지점) 볼머신을 휴대폰에서 조종하�
   → 사용자가 노트북 브라우저로 받아 Google 드라이브에 올리면 드라이브 연결로 가져와 분석
 - iOS 앱 파일은 애플 암호화라 분석 불가
 - 환경 네트워크에 apkpure.com, d.apkpure.com 허용을 추가해 둠 (필요 없으면 제거)
+- 재시도 결과: apkpure 다운로드 페이지 403(차단), PusunIntelligence는 apkpure에서 410(삭제됨) → apkpure 경로로는 불가
+  → 남은 경로: 사용자가 브라우저로 다른 사이트(APKMirror·APKCombo 등)에서 받거나, 안드로이드 기기 Play 스토어, 또는 nRF52840 동글로 통신 기록
