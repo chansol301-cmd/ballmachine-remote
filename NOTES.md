@@ -105,3 +105,6 @@ PUSUN PT-Smart Pro(28개 낙구 지점) 볼머신을 휴대폰에서 조종하�
 - **확정 (공식 사이트 cnpusun.com "App Download" 페이지 QR 해독)**: PUSUN iOS(id6748212857)의 안드로이드판 =
   `com.pusun.pusunintelligence` (Google Play). 공식 배포는 앱스토어/Play만, 공식 사이트에 APK 파일 직접 제공 없음
 - 환경 네트워크에 www.cnpusun.com, cnpusun.com 허용 추가
+- APKCombo에서도 com.pusun.pusunintelligence 410(삭제됨). apkpure·APKCombo 둘 다 없음 → 미러로 직접 다운로드 불가.
+  환경에 apkcombo.com 허용 추가(쓸모없으면 apkpure.com, d.apkpure.com, apkcombo.com 제거 가능)
+  → 남은 경로: 안드로이드 기기에서 Play 스토어 설치 후 APK 추출, 또는 nRF52840 동글 통신 기록, 또는 시험판 실기 확인
